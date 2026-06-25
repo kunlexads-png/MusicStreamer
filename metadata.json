@@ -1,0 +1,6 @@
+{
+  "name": "Emerald Music",
+  "description": "An immersive, premium music streaming web application styled with emerald green and deep neon hues, featuring a powerful player, smart recommendations, customizable playlists, and interactive social features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
